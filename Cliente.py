@@ -2,10 +2,8 @@ from models import SessionLocal
 from CategoriaDAO import CategoriaDAO
 from PeliculaDAO import PeliculaDAO
 
-#Crear sesión
 session = SessionLocal()
 
-#Crear DAO
 categoriaDao = CategoriaDAO(session)
 peliculaDao = PeliculaDAO(session) 
 
